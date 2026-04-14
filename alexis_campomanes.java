@@ -1,6 +1,6 @@
 //escribir un codigo que solicite a un usuario escribir su edad y devolver un texto si es mayor de edad o no
 import java.util.Scanner;
-public class tarea2 {
+public class alexis_campomanes {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
